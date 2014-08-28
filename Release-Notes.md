@@ -1,3 +1,5 @@
+### 1.2.2.RELEASE
+    HTTP-JobStatus-Endpoint (/jobs/executions/{executionId}) now returns the ExitCode and not the BatchStatus
 ### 1.2.0.RELEASE
     Upgrade to Spring Boot 1.1.5
     Support of JSR-352 style jobs
