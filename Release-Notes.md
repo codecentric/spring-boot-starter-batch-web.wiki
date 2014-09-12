@@ -1,4 +1,9 @@
+### 1.2.3.RELEASE
+    Upgrade to Spring Boot 1.1.6
+    Fix Can't make runIdIncrementor work #10
 ### 1.2.2.RELEASE
+    Update JavaDoc
+### 1.2.1.RELEASE
     HTTP-JobStatus-Endpoint (/jobs/executions/{executionId}) now returns the ExitCode and not the BatchStatus
 ### 1.2.0.RELEASE
     Upgrade to Spring Boot 1.1.5
