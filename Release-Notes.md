@@ -1,3 +1,9 @@
+### 1.3.0.RELEASE
+    Upgrade to Spring Boot 1.1.8
+    Metrics
+    Profiling
+    Default listener
+Blog: [spring-boot-starter-batch-web 1.3.0 released](https://blog.codecentric.de/en/2014/11/spring-boot-starter-batch-web-1-3-0-released/)
 ### 1.2.3.RELEASE
     Upgrade to Spring Boot 1.1.6
     Fix Can't make runIdIncrementor work #10
