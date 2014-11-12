@@ -8,7 +8,7 @@ Java batch is becoming a hot topic in enterprise environments these days, but ho
 
 It builds on Spring Batch, Spring Boot and JSR-352.
 
-You may want to switch to the [Getting Started page](https://github.com/codecentric/spring-boot-starter-batch-web/wiki/Getting-Started).
+You may want to switch to the [Getting Started page](https://github.com/codecentric/spring-boot-starter-batch-web/wiki/Getting-Started). If you want to know about the possibilities for configuring the application, switch to [[Configuration options]].
 
 ## Blog roll
 
