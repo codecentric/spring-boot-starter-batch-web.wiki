@@ -1,4 +1,4 @@
-There are two ways to influence spring-boot-starter-batch-web's behaviour. The first way is to set certain properties, the second way is to add certain components to the ApplicationContext. Let's take a look at the available properties first.
+There are two ways to influence spring-boot-starter-batch-web's behaviour. The first way is to set certain properties, the second way is to add certain components to the ApplicationContext. Let's take a look at the available properties first. Note that these are only the properties of spring-boot-starter-batch-web, there are more properties from Spring Boot described in the Spring Boot reference documentation.
 
 | Property name | Description | Default value |
 | ------------- |-------------| -----|
