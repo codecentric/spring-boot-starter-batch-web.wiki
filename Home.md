@@ -17,3 +17,5 @@ Most information about this project will be covered in blog posts. You find them
 [Enterprise-ready production-ready Java batch applications powered by Spring Boot](https://blog.codecentric.de/en/2014/05/enterprise-ready-production-ready-java-batch-applications-powered-spring-boot/)
 
 [spring-boot-starter-batch-web 1.3.0 released](https://blog.codecentric.de/en/2014/11/spring-boot-starter-batch-web-1-3-0-released/)
+
+[Enterprise Java Batch - A best practice architecture](https://blog.codecentric.de/en/2014/11/enterprise-java-batch-best-practice-architecture/)
