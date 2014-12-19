@@ -1,3 +1,5 @@
+From now on we use the regular Github releases function for our release notes ([https://github.com/codecentric/spring-boot-starter-batch-web/releases](https://github.com/codecentric/spring-boot-starter-batch-web/releases)).
+
 ### 1.3.0.RELEASE
     Upgrade to Spring Boot 1.1.8
     Metrics
