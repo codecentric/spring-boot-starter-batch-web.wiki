@@ -56,17 +56,17 @@ counter.batch.simpleJob.step.simpleStep (Listener: beforeStep)
 
 ## Gauges
 
-### Job
+### Job duration for a specific job name
 gauge.batch.simpleJob.duration (Listener: afterJob)
 
-### Step
+### Step duration for a specific job name
 gauge.batch.simpleJob.step.simpleStep.duration (Listener: afterStep)
 
-### Chunk
+### Chunk duration/count for a specific job name
 gauge.batch.simpleJob.step.simpleStep.chunk.duration (Listener: afterChunk)
 gauge.batch.simpleJob.step.simpleStep.chunk.count (Listener: afterChunk)
 
-### Item
+### Item duration/count for a specific job name
 gauge.batch.simpleJob.step.simpleStep.item.duration (Listener: afterChunk)
 gauge.batch.simpleJob.step.simpleStep.item.count (Listener: afterChunk)
 
@@ -76,24 +76,6 @@ gauge.batch.simpleJob.step.simpleStep.DummyItemReader.read.duration (Aspect: rea
 ### Custom
 gauge.batch.simpleJob.step.simpleStep.ExampleService.callExternalRemoteService.duration (Aspect: callExternalRemoteService)
 gauge.batch.simpleJob.step.simpleStep.businesscounter (BatchMetrics)
-
-## Functions
-
-### Show count of job executions for a specific interval
-summarize(hostname.counter.batch.example-job.count, '10m', 'sum', false)
-
-### Show item duration/count for a specific job name
-hostname.gauge.batch.example-job.step.item.duration
-hostname.gauge.batch.example-job.step.item.count
-
-### Show item count for all job executions
-
-<hostname>.gauge.batch.example-job.step.item.duration
-<hostname>.gauge.batch.example-job.step.item.count
-
-denschu.counter.batch.example-job.example-step.count
-denschu.gauge.batch.example-job.example-step.item.duration
-denschu.gauge.batch.example-job.example-step.item.count
 
 ## Notes
 
