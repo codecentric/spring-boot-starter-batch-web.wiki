@@ -45,43 +45,33 @@ curl -G 'http://localhost:8086/db/db1/series?u=root&p=root' --data-urlencode "q=
 https://coderwall.com/p/fg18jq/getting-started-influxdb-grafana-docker
 https://github.com/tutumcloud/tutum-docker-influxdb
 
-## Counter
-
-### Job
-```
-counter.batch.simpleJob (Listener: beforeJob)
-```
-### Step
-```
-counter.batch.simpleJob.step.simpleStep (Listener: beforeStep)
-```
 ## Gauges
 
 ### Job duration for a specific job name
 ```
-gauge.batch.simpleJob.duration (Listener: afterJob)
+timer.batch.simpleJob.duration (Listener: afterJob)
 ```
 ### Step duration for a specific job name
 ```
-gauge.batch.simpleJob.step.simpleStep.duration (Listener: afterStep)
+timer.batch.simpleJob.step.simpleStep.duration (Listener: afterStep)
 ```
 ### Chunk duration/count for a specific job name
 ```
-gauge.batch.simpleJob.step.simpleStep.chunk.duration (Listener: afterChunk)
+timer.batch.simpleJob.step.simpleStep.chunk.duration (Listener: afterChunk)
 gauge.batch.simpleJob.step.simpleStep.chunk.count (Listener: afterChunk)
 ```
 ### Item duration/count for a specific job name
 ```
-gauge.batch.simpleJob.step.simpleStep.item.duration (Listener: afterChunk)
+timer.batch.simpleJob.step.simpleStep.item.duration (Listener: afterChunk)
 gauge.batch.simpleJob.step.simpleStep.item.count (Listener: afterChunk)
 ```
 ### Read/Process/Write methods
 ```
-gauge.batch.simpleJob.step.simpleStep.DummyItemReader.read.duration (Aspect: read)
+timer.batch.simpleJob.step.simpleStep.DummyItemReader.read.duration (Aspect: read)
 ```
 ### Custom
 ```
-gauge.batch.simpleJob.step.simpleStep.ExampleService.callExternalRemoteService.duration (Aspect: callExternalRemoteService)
+timer.batch.simpleJob.step.simpleStep.ExampleService.callExternalRemoteService.duration (Aspect: callExternalRemoteService)
 gauge.batch.simpleJob.step.simpleStep.businesscounter (BatchMetrics)
 ```
 
