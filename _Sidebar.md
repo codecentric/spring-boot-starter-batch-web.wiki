@@ -4,4 +4,5 @@
 * [[Release Notes]]
 * [[Initscript Template]]
 * [[RPM]]
+* [[Metrics]]
 
