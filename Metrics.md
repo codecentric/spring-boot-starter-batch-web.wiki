@@ -1,5 +1,3 @@
-# Metrics for Spring Batch
-
 In this Starter there are a lot of metrics that will be written during jobruns (see below).
 
 ## Configuration
